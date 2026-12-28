@@ -1,8 +1,13 @@
-## Code 3
+# Git Practice
+
+## Code 1 ###
+Creating first feature.
+
+## Code 2 ####
+Adding second feature.
+
+## Code 3 ####
 Fix the application issue.
 
-Hello this is from recovert-dev branch
-
-Added new contents and file 
-
-Now i am pushing somethig again to test git pull command
+## Code 4 ###
+Added application logging to improve troubleshooting.
