@@ -9,4 +9,5 @@ Hello welcome to git practice
 # code 3
 # fix the application issue
 # code 4
+1. Creating first problem on git reset --hard
 
