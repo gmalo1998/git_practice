@@ -5,3 +5,6 @@ Creating first feature.
 
 ## Code 2
 Adding second feature.
+
+## Code 3
+Fix the application issue.
